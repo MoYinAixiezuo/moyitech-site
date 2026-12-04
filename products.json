@@ -1,0 +1,187 @@
+{
+  "brand": {
+    "name": "昩晹科技",
+    "latin": "MOYITECH",
+    "sub": "独立软件工作室 / 本地优先 / 数据属于你 / 克制",
+    "email": "moyitechai@outlook.com",
+    "github": "https://github.com/MoYinAixiezuo",
+    "gitee": "https://gitee.com/AI-moyin"
+  },
+  "hero": {
+    "eyebrow": "INDEPENDENT SOFTWARE STUDIO / 2026",
+    "title": "致力于构建真正属于创作者的生产力工具。",
+    "subtitle": "昩晹科技是一家坚持“本地优先”的独立工作室。我们相信复杂的计算可以交给 AI，但核心的数据必须留在用户的硬盘里。",
+    "cta": "探索我们的产品"
+  },
+  "products": [
+    {
+      "id": "moyin",
+      "name": "墨引",
+      "latin": "MOYIN",
+      "status": "live",
+      "flagship": true,
+      "badge": "首發旗艦 / FLAGSHIP",
+      "positioning": "长篇网文工业化创作系统",
+      "summary": "从全书总纲到章节正文，把设定、人物、伏笔、审稿和导出收进同一条工作流。不是替你写，而是让长篇不脱节、不剧透、不崩盘。",
+      "tags": ["本地优先", "AI 辅助", "长篇写作", "Windows"],
+      "features": [
+        {"title": "不脱节", "desc": "全书总纲 → 卷纲 → 章纲的强上下文推演；续推二十章也先对齐全书主线。"},
+        {"title": "不剧透", "desc": "防超前点播、防上帝视角的信息差隔离铁律；角色只知道当前进度该知道的事。"},
+        {"title": "不崩盘", "desc": "老书抢救室、设定库联动、战力防吃书扫描；写废的稿子也能拆骨架重排。"},
+        {"title": "不挑食", "desc": "内置题材大师库与文风 DNA；都市、规则怪谈、系统流、快穿、甜宠、末世、巫师、仙侠都能直接开写。"}
+      ],
+      "detail": [
+        "全书宏观大纲、卷纲、章纲与正文分级注入，避免越写越偏。",
+        "人物、势力、道具、伏笔、时间线统一登记；保存章节自动做联动检测。",
+        "审稿中心：番茄追读体检、全书关联扫描、AI 圆场与重写本章。",
+        "老书抢救室：分块提取骨架，生成全书卷宗与前三十章阶段细纲。",
+        "本地 JSON 存档、历史版本与自动快照；离线也能写作、管理设定和导出。"
+      ],
+      "links": {
+        "github": {"label": "GitHub 下载", "url": "https://github.com/MoYinAixiezuo/AI-MOYIN/releases", "status": "live"},
+        "gitee": {"label": "Gitee 下载", "url": "https://gitee.com/AI-moyin/let-writing-be-your-guide/releases", "status": "live"},
+        "store": {"label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9P5GRZ5X1S4Q", "status": "pending"},
+        "web": {"label": "网页版", "url": "https://moyin.moyitech.top", "status": "live"}
+      }
+    },
+    {
+      "id": "future-01",
+      "name": "Project 01",
+      "latin": "INCUBATING",
+      "status": "incubating",
+      "flagship": false,
+      "badge": "开发中 / IN DEVELOPMENT",
+      "positioning": "写作效率工具",
+      "summary": "下一款工具正在孵化中。昩晹科技将持续在写作、效率、本地 AI 领域深耕。",
+      "tags": ["开发中", "敬请期待"],
+      "features": [],
+      "detail": [],
+      "links": {}
+    },
+    {
+      "id": "future-02",
+      "name": "Project 02",
+      "latin": "RESEARCH",
+      "status": "research",
+      "flagship": false,
+      "badge": "概念验证 / RESEARCH",
+      "positioning": "本地 AI 工作流",
+      "summary": "一个尚未公开的本地优先实验。先把数据边界做好，再谈功能。",
+      "tags": ["开发中", "本地 AI"],
+      "features": [],
+      "detail": [],
+      "links": {}
+    }
+  ],
+  "changelog": [
+    {
+      "productId": "moyin",
+      "version": "26.01.8",
+      "date": "2026-11-14",
+      "categories": ["核心重构", "新功能"],
+      "title": "长线大纲滚动推演",
+      "items": [
+        "结合前情推演后续 20 章细纲，强制承接上一章最后一句。",
+        "卷纲 AI 与智能拆纲注入全书宏观大纲、卷目标、人物白名单与篇幅锁。",
+        "新增全书宏观大纲：起承转合、金手指升级路线与最终目标。",
+        "AI 消息新增「重写本章」反向约束；正文生成强制净网过滤。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.7",
+      "date": "2026-11-12",
+      "categories": ["Bug修复", "新功能"],
+      "title": "分章与章节管理",
+      "items": [
+        "修复重新智能分章的空章、重复标题与中英文数字重叠问题。",
+        "新增撤回本次分章、全局章节管理、批量合并、重编号和拖动排序。",
+        "章节列表增加字数与全书总字数；超长/过短章节颜色提示。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.6",
+      "date": "2026-11-12",
+      "categories": ["新功能", "Bug修复"],
+      "title": "导入后的后悔药与长期大纲",
+      "items": [
+        "整篇导入后可在编辑器内重新智能分章。",
+        "老书抢救改为全书卷宗计划与前三十章细纲两步生成。",
+        "转世重修按多卷计划创建新作品，不再只有二十章细纲。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.5",
+      "date": "2026-11-12",
+      "categories": ["核心重构", "Bug修复"],
+      "title": "稳定性收尾",
+      "items": [
+        "老书抢救增加分块上限与进度保护，避免长文解析卡死。",
+        "保存请求去重，本地快照间隔缩短，增强断电保护。",
+        "无 API Key 时完成本地写作、设定管理和导出回归。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.4",
+      "date": "2026-11-12",
+      "categories": ["核心重构", "新功能"],
+      "title": "创作与抢救中枢",
+      "items": [
+        "新增老书抢救室、AI 急诊室、文风 DNA 与去 AI 味清洗。",
+        "剧情推演、AI 圆场、过渡章节与三种抢救动作接入统一工作流。",
+        "侧边栏重组为创作、设定、大纲、审稿、抢救五个工作台。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.3",
+      "date": "2026-11-12",
+      "categories": ["新功能"],
+      "title": "全书关联扫描与番茄包装",
+      "items": [
+        "审稿中心新增全书关联扫描；战力、道具、技能与人设风险清单。",
+        "新增番茄包装盒：五个书名与三个带钩子的简介。",
+        "风险项支持 AI 圆场并插入正文。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.2",
+      "date": "2026-11-11",
+      "categories": ["新功能", "核心重构"],
+      "title": "番茄追读与智能拆纲",
+      "items": [
+        "新增番茄追读体检：钩子分数、爽点密度、流失点和完读率预测。",
+        "新增 AI 智能拆纲：全书简纲拆成可确认的章节卡。",
+        "新增番茄格式复制与正文覆盖历史版本。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.1",
+      "date": "2026-11-10",
+      "categories": ["核心重构", "Bug修复"],
+      "title": "导入与编辑器基础修复",
+      "items": [
+        "导入章节识别与设定/大纲附录隔离。",
+        "修复编辑器工具栏在窄窗口下的遮挡。",
+        "统一章节状态、字数统计和自动保存。"
+      ]
+    },
+    {
+      "productId": "moyin",
+      "version": "26.01.0",
+      "date": "2026-11-10",
+      "categories": ["核心重构"],
+      "title": "26.x 起点",
+      "items": [
+        "本地优先的项目结构与 JSON 存档。",
+        "人物、势力、世界观、时间线、伏笔与正文统一工作台。",
+        "建立 AI 上下文拼装与结构化输出基础。"
+      ]
+    }
+  ]
+}
